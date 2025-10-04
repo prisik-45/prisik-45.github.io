@@ -1,0 +1,33 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run FastAPI Server",
+			"type": "shell",
+			"command": "\"C:/Users/prince/Documents/Prince Documents/Portfolio Code/.venv/Scripts/python.exe\" -m uvicorn app:app --reload",
+			"isBackground": true,
+			"problemMatcher": [
+				"$eslint-stylish"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run FastAPI Server",
+			"type": "shell",
+			"command": "\"C:\\Users\\prince\\Documents\\Prince Documents\\Portfolio Code\\.venv\\Scripts\\python.exe\" -m uvicorn app:app --reload",
+			"isBackground": true,
+			"problemMatcher": [
+				"$eslint-stylish"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run FastAPI Server",
+			"type": "shell",
+			"command": "python -m uvicorn app:app --reload",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
